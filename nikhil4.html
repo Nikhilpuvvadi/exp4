@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <style>
+        /* General Body and Page Layout */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-top: 60px; /* Space for the fixed nav bar */
+            background-color: #f4f4f4;
+        }
+
+        /* Fixed Horizontal Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            position: fixed; /* Makes the navbar stick to the top */
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            box-sizing: border-box;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+
+        .navbar a:hover {
+            background-color: #575757;
+        }
+
+        .logo-title {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-title img {
+            height: 40px; /* Adjust as needed */
+            margin-right: 10px;
+        }
+
+        .nav-links {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin: 0 10px;
+        }
+
+        /* Illustration Showcase Section */
+        .illustration-showcase {
+            padding: 40px 20px;
+            text-align: center;
+            background-color: #e9e9e9;
+        }
+
+        .illustration-showcase h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .illustrations {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap; /* Allows items to wrap to the next line on smaller screens */
+        }
+
+        .illustration-item {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            width: 300px; /* Adjust as needed */
+            margin-bottom: 20px;
+        }
+
+        .illustration-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        .illustration-item p {
+            color: #555;
+        }
+
+        /* Login Form Container */
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px; /* Added padding for better spacing */
+            min-height: calc(100vh - 60px - 121px); /* Adjusted min-height to account for the new section's default height */
+        }
+
+        .login-form {
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px; /* Rounded Corners */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Box Shadow */
+            width: 300px;
+            position: relative; /* Use relative position as a reference for child elements */
+        }
+
+        .login-form h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .login-form label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+        }
+
+        .login-form input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px; /* Rounded Corners */
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+
+        .login-form input:focus {
+            border-color: #007BFF;
+            outline: none;
+        }
+
+        .login-form button {
+            width: 100%;
+            padding: 12px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 8px; /* Rounded Corners */
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .login-form button:hover,
+        .login-form button:focus {
+            background-color: #0056b3;
+            outline: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-title">
+            <img src="https://via.placeholder.com/40" alt="Logo">
+            <h1>My App</h1>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#login">Login</a></li>
+        </ul>
+    </nav>
+
+    <section class="illustration-showcase">
+        <h2>Illustration Showcase</h2>
+        <div class="illustrations">
+            <div class="illustration-item">
+                <img src="https://media.istockphoto.com/id/1530808203/photo/young-latin-woman-artist-selling-her-art-at-outdoor-market.jpg?s=612x612&w=0&k=20&c=AImKi0H6_iopZedSc1HWSD7o5zgtjLeXeRzVEGr3ySE=" alt="Illustration 1">
+                <p>Description of the first illustration.</p>
+            </div>
+            <div class="illustration-item">
+                <img src="https://media.gettyimages.com/id/526920005/photo/outdoor-art-gallery-on-union-square-san-francisco.jpg?s=612x612&w=gi&k=20&c=WySaArug2SunklT6Q9d-mRegeFtxZqnPUuLTluUGj58=" alt="Illustration 2">
+                <p>Description of the second illustration.</p>
+            </div>
+            <div class="illustration-item">
+                <img src="https://media.istockphoto.com/id/1306949457/vector/people-searching-for-creative-solutions-teamwork-business-concept-modern-vector-illustration.jpg?s=612x612&w=0&k=20&c=sn3zEkT0ft7FsKk2Rp6PdsJqT5ZPOCqrQSgzoGeTp64=" alt="Illustration 3">
+                <p>Description of the third illustration.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="login-container">
+        <div class="login-form">
+            <h2>Login</h2>
+            <form action="#" method="post">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit">Log In</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
+
